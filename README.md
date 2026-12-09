@@ -330,6 +330,10 @@ make help      # list every target
 
 Requires Go 1.24 or newer and nothing else.
 
+## Canonical Planning
+
+Canonical planning for `howlforge` lives in `howl-workspace` (`projects/howlforge/`). The `.howlproject` marker (`howlforge`) identifies this repository, and contributors can inspect status and plans via `howlproject discover` and `howlproject export`.
+
 ## License
 
 MIT. See [`LICENSE`](LICENSE).
